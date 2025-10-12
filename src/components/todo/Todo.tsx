@@ -6,6 +6,7 @@ import TodoStats from "./TodoStats.tsx";
 import Button from "../ui/Button.tsx";
 
 
+
 const getInitialTodos = (): TodoProps[] => {
     const stored = localStorage.getItem("todos");
     return stored ? JSON.parse(stored) : [];
